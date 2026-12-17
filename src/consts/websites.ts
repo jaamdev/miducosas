@@ -5,6 +5,11 @@ const websites = [
     img: "midu.svg"
   },
   {
+    title: "Brechas.es",
+    url: "https://brechas.es",
+    img: "brechas.svg"
+  },
+  {
     title: "InfoLaVelada.com",
     url: "https://infolavelada.com",
     img: "infolavelada.svg"
@@ -13,6 +18,16 @@ const websites = [
     title: "Canirun.ai",
     url: "https://canirun.ai",
     img: "canirun.svg"
+  },
+  {
+    title: "ItsFree.ai",
+    url: "https://itsfree.ai",
+    img: "itsfree.svg"
+  },
+  {
+    title: "RunOnWeb.ai",
+    url: "https://runonweb.ai",
+    img: "runonweb.svg"
   },
   {
     title: "AutoSkills.sh",
@@ -38,6 +53,11 @@ const websites = [
     title: "AprendeSQL.dev",
     url: "https://aprendesql.dev",
     img: "aprendesql.svg"
+  },
+  {
+    title: "AprendeRust.dev",
+    url: "https://aprenderust.dev",
+    img: "aprenderust.svg"
   },
   {
     title: "Opengraph.to",
@@ -78,7 +98,17 @@ const websites = [
     title: "Reactjs.wiki",
     url: "https://reactjs.wiki",
     img: "reactjswiki.svg"
-  }
+  },
+  {
+    title: "Halloween.dev",
+    url: "https://halloween.dev",
+    img: "halloween.svg"
+  },
+  {
+    title: "MargaretHamilton.dev",
+    url: "https://margarethamilton.dev",
+    img: "margarethamilton.svg"
+  },
 ]
 
 export default websites
